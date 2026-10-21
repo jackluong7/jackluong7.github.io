@@ -3,385 +3,898 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jack Luong | Product Analyst & AI Builder</title>
-<meta name="description" content="Jack Luong is a product analyst and AI builder focused on product analytics, AI safety, enterprise technology, and practical AI systems.">
+<title>Jack Luong | Data Analytics & Technology</title>
+<meta name="description" content="Jack Luong is a Penn State student with experience in data analysis, AI safety testing, and technology consulting. Graduating May 2027.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Jack Luong | Product Analyst & AI Builder">
-<meta property="og:description" content="Product analyst and AI builder working across AI safety, product analytics, and enterprise technology.">
+<meta property="og:title" content="Jack Luong | Data Analytics & Technology">
+<meta property="og:description" content="Penn State student with experience in data analysis, AI safety testing, and technology consulting. Graduating May 2027.">
 <meta property="og:url" content="https://jackluong7.github.io/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Jack Luong | Product Analyst & AI Builder">
-<meta name="twitter:description" content="Product analyst and AI builder working across AI safety, product analytics, and enterprise technology.">
+<meta name="twitter:title" content="Jack Luong | Data Analytics & Technology">
+<meta name="twitter:description" content="Penn State student with experience in data analysis, AI safety testing, and technology consulting. Graduating May 2027.">
 <link rel="canonical" href="https://jackluong7.github.io/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- EDIT DESIGN: colors, fonts, spacing, and mobile styles below. -->
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --navy: #0a0f1e;
-    --navy-mid: #111827;
-    --navy-light: #1a2235;
-    --accent: #d0ad4f;
-    --accent-light: #ecd27f;
-    --text: #f0ece4;
-    --text-muted: #a7adba;
-    --border: rgba(208, 173, 79, 0.24);
-  }
-  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-  body {
-    background: var(--navy);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.7;
-  }
-  a { color: inherit; }
-  .skip-link {
-    position: fixed;
-    top: 0.75rem;
-    left: 0.75rem;
-    z-index: 1000;
-    padding: 0.7rem 1rem;
-    background: var(--accent);
-    color: var(--navy);
-    font-weight: 600;
-    transform: translateY(-180%);
-  }
-  .skip-link:focus { transform: translateY(0); }
-  :focus-visible { outline: 2px solid var(--accent-light); outline-offset: 4px; }
-  nav {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 100;
-    padding: 1.15rem 4rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: rgba(10, 15, 30, 0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
-  }
-  nav .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: var(--accent);
-    letter-spacing: 0.05em;
-    text-decoration: none;
-  }
-  nav ul { list-style: none; display: flex; gap: 2.25rem; }
-  nav ul a {
-    color: var(--text-muted);
-    text-decoration: none;
-    font-size: 0.78rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-  nav ul a:hover { color: var(--accent); }
-  .nav-toggle {
-    display: none;
-    background: transparent;
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 0.55rem 0.7rem;
-    font: inherit;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    cursor: pointer;
-  }
-  main { overflow: hidden; }
-  section { padding: 6rem 4rem; max-width: 1100px; margin: 0 auto; }
+:root {
+  --paper: #f5f3ed;
+  --ink: #182e29;
+  --muted: #5b6862;
+  --green: #235a48;
+  --line: #d4d9ce;
+  --wash: #e9ede3;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+a:hover { color: var(--green); }
+button { font: inherit; }
+::selection { background: #c7d8ae; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 5px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -90px;
+  left: 20px;
+  background: var(--ink);
+  color: white;
+  padding: 12px;
+  z-index: 1000;
+}
+
+.skip-link:focus { top: 12px; }
+
+/* Navigation */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1440px;
+  margin: auto;
+  padding: 21px 6%;
+  background: rgba(245, 243, 237, .96);
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: -.8px;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul a {
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.nav-toggle {
+  display: none;
+  border: 1px solid var(--line);
+  background: none;
+  padding: 8px 12px;
+  color: var(--ink);
+}
+
+/* Introduction */
+main {
+  max-width: 1440px;
+  margin: auto;
+}
+
+.hero {
+  padding: 90px 6% 65px;
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: 7%;
+  align-items: center;
+}
+
+.hero-tag,
+.section-label,
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.hero-tag {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--green);
+  margin-bottom: 30px;
+}
+
+.hero-tag::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(50px, 6.7vw, 96px);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -4px;
+  margin: 0 0 26px;
+}
+
+h1 em {
+  font-weight: 400;
+  color: var(--green);
+}
+
+.hero-sub {
+  max-width: 490px;
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0 0 30px;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 13px 20px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--ink);
+  transition: background .2s, color .2s;
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.btn-primary:hover {
+  background: var(--green);
+  color: white;
+}
+
+.btn-outline:hover { background: var(--wash); }
+
+.hero-aside {
+  padding: 32px;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  position: relative;
+}
+
+.hero-aside::before {
+  content: 'JL';
+  font-family: var(--serif);
+  font-size: 100px;
+  line-height: 1;
+  color: #b9c6b1;
+  display: block;
+  margin-bottom: 40px;
+  letter-spacing: -10px;
+}
+
+.hero-aside h2 {
+  font-size: 30px;
+  margin: 12px 0 18px;
+}
+
+.hero-aside p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.aside-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #bec9b5;
+  font-size: 10px;
+}
+
+.intro-strip {
+  margin: 0 6%;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.intro-strip strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Sections */
+section { padding: 85px 6%; }
+
+.section-label {
+  color: var(--green);
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(32px, 4vw, 50px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin: 0 0 35px;
+}
+
+h3 { margin: 0; }
+p { margin: 0 0 18px; }
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 0;
+  border: 1px solid var(--line);
+}
+
+.project-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+}
+
+.project-card:first-child {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.project-card:last-child { border: 0; }
+
+.project-number {
+  font-size: 11px;
+  margin-bottom: 45px;
+  opacity: .6;
+}
+
+.project-card h3 {
+  font-family: var(--serif);
+  font-size: 27px;
+  line-height: 1.15;
+  font-weight: 400;
+  margin-bottom: 18px;
+  letter-spacing: -.5px;
+}
+
+.project-card p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.project-card:first-child p { color: #c2cec5; }
+
+.project-outcome {
+  font-size: 11px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.project-card:first-child .project-outcome {
+  border-color: #486057;
+  color: #d9e8be;
+}
+
+/* Experience */
+#experience { padding-top: 30px; }
+
+.exp-item {
+  display: grid;
+  grid-template-columns: 25% 1fr;
+  gap: 6%;
+  border-top: 1px solid var(--line);
+  padding: 30px 0;
+}
+
+.exp-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.exp-company {
+  font-size: 14px;
+  font-weight: 700;
+  max-width: 210px;
+}
+
+.exp-company a { text-decoration-thickness: 1px; }
+
+.exp-date {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 7px;
+}
+
+.exp-role {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.exp-summary {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.exp-points {
+  padding-left: 17px;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 15px 0;
+}
+
+.exp-points li {
+  padding-left: 4px;
+  margin-bottom: 8px;
+}
+
+.exp-points li::marker { color: var(--green); }
+
+.exp-tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.tag,
+.skill-item {
+  font-size: 10px;
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+/* About */
+#about {
+  background: var(--wash);
+  margin: 0 6%;
+  padding: 45px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.5fr .65fr;
+  gap: 10%;
+}
+
+.about-text p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.about-facts {
+  border-left: 1px solid #c5cfc0;
+  padding-left: 30px;
+}
+
+.fact {
+  padding: 0 0 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #c5cfc0;
+}
+
+.fact strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.fact span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Skills and certifications */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 50px;
+  margin-bottom: 3rem;
+}
+
+.skill-group-title {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.skill-items {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.skill-item {
+  font-size: 12px;
+  background: #eeeee6;
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.cert-card {
+  padding: 20px 20px 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.cert-issuer {
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.cert-name {
+  font-size: 13px;
+  max-width: 230px;
+}
+
+.cert-date {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* Scholarships */
+#honors { padding-top: 0; }
+
+.honor-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+
+.honor-name { font-size: 14px; }
+
+.honor-org {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.honor-year {
+  font-size: 12px;
+  color: var(--green);
+  margin-left: 20px;
+}
+
+/* Contact */
+.contact-section {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 65px max(6%, calc((100% - 1268px) / 2));
+  margin-top: 25px;
+}
+
+.contact-section .section-label { color: #c6d8ab; }
+
+.contact-section h2 {
+  font-size: clamp(40px, 6vw, 76px);
+  margin: 12px 0 20px;
+}
+
+.contact-section p {
+  font-size: 14px;
+  color: #becdc5;
+  max-width: 500px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.contact-links .btn {
+  border-color: #72867b;
+  color: var(--paper);
+}
+
+.contact-links .btn-primary {
+  background: #d8e5c4;
+  color: var(--ink);
+  border-color: #d8e5c4;
+}
+
+.contact-links .btn:hover {
+  background: #345747;
+  color: white;
+}
+
+footer {
+  padding: 22px 6%;
+  background: var(--ink);
+  border-top: 1px solid #3a5048;
+  color: #b6c4bb;
+  font-size: 10px;
+  text-align: left;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
   .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 8rem 4rem 5rem;
-    max-width: 1100px;
-    margin: 0 auto;
+    gap: 5%;
+    padding-top: 65px;
   }
-  .hero-tag {
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
-  .hero-tag::before { content: ''; width: 2rem; height: 1px; background: var(--accent); }
-  h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(3.5rem, 8vw, 7rem);
-    font-weight: 900;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    margin-bottom: 1.5rem;
-  }
-  h1 span { color: var(--accent); }
-  .hero-kicker {
-    color: var(--text);
-    font-size: clamp(1.15rem, 2vw, 1.45rem);
-    font-weight: 500;
-    margin-bottom: 0.75rem;
-  }
-  .hero-sub {
-    font-size: 1.04rem;
-    color: var(--text-muted);
-    max-width: 650px;
-    margin-bottom: 2.5rem;
-    line-height: 1.8;
-  }
-  .hero-proof {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem 1.5rem;
-    margin-bottom: 2.5rem;
-    color: var(--text-muted);
-    font-size: 0.84rem;
-  }
-  .hero-proof strong { color: var(--accent-light); font-weight: 600; }
-  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn {
-    padding: 0.85rem 2rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-decoration: none;
-    border-radius: 2px;
-    transition: all 0.2s;
-    cursor: pointer;
-    display: inline-block;
-  }
-  .btn-primary { background: var(--accent); color: var(--navy); border: 1px solid var(--accent); }
-  .btn-primary:hover { background: var(--accent-light); border-color: var(--accent-light); }
-  .btn-outline { background: transparent; color: var(--text); border: 1px solid rgba(240, 236, 228, 0.35); }
-  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-  .divider { width: 3rem; height: 1px; background: var(--accent); margin-bottom: 1rem; }
-  .section-label {
-    font-size: 0.7rem;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 0.5rem;
-  }
-  h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 700;
-    margin-bottom: 3rem;
-    line-height: 1.2;
-  }
-  .about-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 4rem; align-items: start; }
-  .about-text p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 1rem; }
-  .about-facts { border-left: 1px solid var(--border); padding-left: 2rem; }
-  .fact { padding: 0 0 1.35rem; margin-bottom: 1.35rem; border-bottom: 1px solid var(--border); }
-  .fact:last-child { margin-bottom: 0; }
-  .fact strong { display: block; color: var(--accent-light); font-size: 1.25rem; margin-bottom: 0.2rem; }
-  .fact span { color: var(--text-muted); font-size: 0.85rem; }
-  .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+
+  h1 { letter-spacing: -2px; }
+  .hero-aside { padding: 24px; }
+  .projects-grid { grid-template-columns: 1fr; }
+
   .project-card {
-    background: var(--navy-light);
-    border: 1px solid var(--border);
-    padding: 1.75rem;
-    display: flex;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .project-number { margin-bottom: 22px; }
+  .project-card p { max-width: 620px; }
+  .project-card:last-child { border-bottom: 0; }
+  .certs-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  nav { padding: 17px 6%; }
+  .nav-toggle { display: block; }
+
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 16px 6%;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
     flex-direction: column;
-    min-height: 100%;
+    gap: 0;
   }
-  .project-number { font-family: 'Playfair Display', serif; color: var(--accent); font-weight: 700; margin-bottom: 1.5rem; }
-  .project-card h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; line-height: 1.3; margin-bottom: 0.75rem; }
-  .project-card p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
-  .project-outcome { margin-top: auto; border-top: 1px solid var(--border); padding-top: 1rem; color: var(--accent-light); font-size: 0.82rem; font-weight: 500; }
-  .experience-list { display: flex; flex-direction: column; }
-  .exp-item {
-    border-top: 1px solid var(--border);
-    padding: 2.25rem 0;
+
+  nav ul.open { display: flex; }
+
+  nav ul a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 48px;
+    padding-bottom: 35px;
+    gap: 32px;
+  }
+
+  h1 { font-size: 57px; }
+  .hero-sub { font-size: 15px; }
+
+  .hero-aside {
     display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: 3rem;
+    grid-template-columns: 1fr 2fr;
+    gap: 0 20px;
   }
-  .exp-item:last-child { border-bottom: 1px solid var(--border); }
-  .exp-meta { padding-top: 0.25rem; }
-  .exp-company { font-weight: 500; color: var(--accent); font-size: 0.9rem; margin-bottom: 0.25rem; }
-  .exp-date { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.05em; }
-  .exp-role { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 0.85rem; }
-  .exp-summary { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.75rem; }
-  .exp-points { color: var(--text-muted); font-size: 0.93rem; padding-left: 1.1rem; }
-  .exp-points li { margin-bottom: 0.45rem; padding-left: 0.2rem; }
-  .exp-points li::marker { color: var(--accent); }
-  .exp-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-  .tag {
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 0.3rem 0.7rem;
-    border: 1px solid var(--border);
-    border-radius: 100px;
-    color: var(--text-muted);
+
+  .hero-aside::before {
+    grid-row: 1 / 5;
+    font-size: 70px;
+    align-self: center;
+    margin: 0;
   }
-  .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-  .skill-group { background: var(--navy-light); border: 1px solid var(--border); padding: 1.75rem; border-radius: 2px; }
-  .skill-group-title { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
-  .skill-items { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .skill-item { font-size: 0.8rem; color: var(--text-muted); background: rgba(201, 168, 76, 0.06); border: 1px solid var(--border); padding: 0.3rem 0.75rem; border-radius: 2px; }
-  .certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .cert-card { border: 1px solid var(--border); padding: 1.4rem; background: var(--navy-light); border-radius: 2px; }
-  .cert-issuer { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
-  .cert-name { font-size: 0.9rem; font-weight: 500; line-height: 1.4; margin-bottom: 0.5rem; }
-  .cert-date { font-size: 0.78rem; color: var(--text-muted); }
-  .honors-list { display: flex; flex-direction: column; }
-  .honor-item { border-top: 1px solid var(--border); padding: 1.5rem 0; display: flex; justify-content: space-between; align-items: center; }
-  .honor-item:last-child { border-bottom: 1px solid var(--border); }
-  .honor-name { font-size: 1rem; font-weight: 500; }
-  .honor-org { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem; }
-  .honor-year { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--accent); font-weight: 700; text-align: right; flex-shrink: 0; margin-left: 2rem; }
-  .contact-section { text-align: center; border-top: 1px solid var(--border); padding: 6rem 4rem; }
-  .contact-section h2 { margin-bottom: 1rem; }
-  .contact-section p { color: var(--text-muted); max-width: 540px; margin: 0 auto 2.5rem; }
-  .contact-links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
-  footer { text-align: center; padding: 2rem; color: var(--text-muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
-  @media (max-width: 900px) {
-    .projects-grid, .certs-grid { grid-template-columns: 1fr 1fr; }
-    .about-grid { gap: 2.5rem; }
+
+  .hero-aside h2 { font-size: 24px; }
+  .aside-bottom { margin-top: 16px; }
+
+  .intro-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 11px;
   }
-  @media (max-width: 720px) {
-    nav { padding: 0.85rem 1.25rem; }
-    .nav-toggle { display: block; }
-    nav ul {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-      padding: 0.75rem 1.25rem 1.15rem;
-      background: rgba(10, 15, 30, 0.98);
-      border-bottom: 1px solid var(--border);
-      flex-direction: column;
-      gap: 0;
-    }
-    nav ul.open { display: flex; }
-    nav ul a { display: block; padding: 0.7rem 0; }
-    section, .hero { padding-left: 1.5rem; padding-right: 1.5rem; }
-    section { padding-top: 4.5rem; padding-bottom: 4.5rem; }
-    .hero { min-height: auto; padding-top: 8rem; padding-bottom: 5rem; }
-    .hero-proof { flex-direction: column; gap: 0.35rem; }
-    .about-grid, .projects-grid, .skills-grid, .certs-grid { grid-template-columns: 1fr; }
-    .about-facts { border-left: 0; border-top: 1px solid var(--border); padding: 1.75rem 0 0; }
-    .exp-item { grid-template-columns: 1fr; gap: 0.6rem; }
-    .contact-section { padding: 4.5rem 1.5rem; }
-    .contact-links .btn { width: 100%; max-width: 330px; }
+
+  section {
+    padding-top: 60px;
+    padding-bottom: 60px;
   }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { transition: none !important; }
+
+  .exp-item {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
+
+  .exp-company { max-width: none; }
+  .exp-role { font-size: 24px; }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  #about { padding: 28px; }
+
+  .about-facts {
+    border-left: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .fact {
+    margin: 0;
+    padding: 12px 0;
+  }
+
+  .skills-grid,
+  .certs-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .certs-grid { gap: 0; }
+  .hero-cta .btn { flex: 1; }
+  .contact-links .btn { flex: 1; }
+
+  .contact-section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  footer { line-height: 1.8; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
 </style>
 </head>
+
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
+
 <nav aria-label="Primary navigation">
-  <a href="#main-content" class="logo" aria-label="Jack Luong, home">JL</a>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <a href="#main-content" class="logo" aria-label="Jack Luong, home">
+    Jack Luong<span aria-hidden="true">.</span>
+  </a>
+
+  <button
+    class="nav-toggle"
+    type="button"
+    aria-expanded="false"
+    aria-controls="nav-links"
+  >Menu</button>
+
   <ul id="nav-links">
-    <li><a href="#about">About</a></li>
     <li><a href="#projects">Work</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
 <main id="main-content">
+
+  <!-- EDIT INTRODUCTION HERE -->
   <header class="hero">
-    <div class="hero-tag">Philadelphia, PA</div>
-    <h1>Jack<br><span>Luong.</span></h1>
-    <p class="hero-kicker">Product analyst building safer, more useful AI products.</p>
-    <p class="hero-sub">I turn ambiguous product questions into measurable findings, clear dashboards, and shipped improvements. At MyDD.ai, my child-safety analysis helped a chatbot earn the #1 conversation-safety ranking on a public benchmark.</p>
-    <div class="hero-proof" aria-label="Selected results">
-      <span><strong>781</strong> benchmark scenarios</span>
-      <span><strong>91.7%</strong> exemplary score</span>
-      <span><strong>5</strong> failure patterns diagnosed</span>
-      <span><strong>6</strong> product configurations improved</span>
+    <div class="hero-main">
+      <div class="hero-tag">Philadelphia, PA · Penn State</div>
+      <h1>Jack<br><em>Luong.</em></h1>
+
+      <p class="hero-sub">
+        I'm a senior studying Enterprise Technology Integration at Penn State.
+        My experience includes data analysis at Accenture, AI safety testing
+        at RAILE, and AI-agent development at Guidewise.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          View projects <span aria-hidden="true">↗</span>
+        </a>
+        <a href="mailto:jackluong7@gmail.com" class="btn btn-outline">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div class="hero-cta">
-      <a href="#projects" class="btn btn-primary">View Featured Work</a>
-      <a href="mailto:jackluong7@gmail.com" class="btn btn-outline">Get in Touch</a>
-    </div>
+
+    <aside class="hero-aside" aria-label="Introduction">
+      <div class="eyebrow">Career interests</div>
+      <h2>Data analytics &amp;<br>technology consulting</h2>
+
+      <p>
+        Seeking full-time roles beginning May 2027, with interests in
+        business intelligence, product analytics, and AI.
+      </p>
+
+      <div class="aside-bottom">
+        <span>Graduating May 2027</span>
+        <span>Philadelphia, PA</span>
+      </div>
+    </aside>
   </header>
 
-  <section id="about">
-    <div class="section-label">About</div>
-    <div class="divider"></div>
-    <h2>Analytical by training.<br>Product-minded in practice.</h2>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>I'm a senior at Penn State studying Enterprise Technology Integration, graduating in May 2027. My work sits where product decisions, data, and enterprise systems meet, supported by a Business Fundamentals Certificate from the Smeal College of Business.</p>
-        <p>In 2026, I worked across two AI organizations. At MyDD.ai, I ran a large-scale child-safety benchmark, translated the findings into a product analytics dashboard, and shipped safety improvements to production. At Guidewise, I was a founding member of a Claude consulting team within Anthropic's Claude Partner Network, contributing to AI-agent workflows for enterprise clients.</p>
-        <p>Previously, I supported a major corporate divestment as an Accenture business analyst and taught Java programming to high school students at the University of Pennsylvania. I'm seeking full-time product analytics, AI, and technology consulting opportunities beginning May 2027.</p>
-      </div>
-      <aside class="about-facts" aria-label="Quick facts">
-        <div class="fact"><strong>May 2027</strong><span>Penn State graduation</span></div>
-        <div class="fact"><strong>Product + AI</strong><span>Primary career focus</span></div>
-        <div class="fact"><strong>First-generation</strong><span>College student from Philadelphia</span></div>
-      </aside>
-    </div>
-  </section>
+  <div class="intro-strip" aria-label="Experience across organizations">
+    <span>Previous experience</span>
+    <strong>RAILE / formerly MyDD.ai</strong>
+    <strong>Guidewise</strong>
+    <strong>Accenture / DuPont</strong>
+    <strong>University of Pennsylvania</strong>
+  </div>
 
+  <!-- EDIT FEATURED WORK HERE -->
   <section id="projects">
-    <div class="section-label">Featured Work</div>
-    <div class="divider"></div>
-    <h2>Problems I've turned into products.</h2>
+    <div class="section-label">Portfolio</div>
+    <h2>Selected projects</h2>
+
     <div class="projects-grid">
       <article class="project-card">
         <div class="project-number">01</div>
-        <h3>AI Safety Benchmark & Product Dashboard</h3>
-        <p>Ran 781 child-safety scenarios, analyzed category-level risk, and built a dashboard that made historical runs and head-to-head model performance understandable to the full team.</p>
-        <div class="project-outcome">Outcome: 91.7% exemplary score and #1 for conversation safety</div>
+        <h3>AI Safety Testing &amp; Dashboard</h3>
+
+        <p>
+          Ran 781 child-safety scenarios, analyzed category-level risk, and
+          built a dashboard that made historical runs and head-to-head
+          model performance understandable to the full team.
+        </p>
+
+        <div class="project-outcome">
+          781 scenarios · 91.7% exemplary · #1 for conversation safety
+        </div>
       </article>
+
       <article class="project-card">
         <div class="project-number">02</div>
-        <h3>Discovery Call Prep Agent</h3>
-        <p>Translated client requirements into an automated research workflow and implemented source-reliability tiers plus a review gate across six repository files.</p>
-        <div class="project-outcome">Outcome: more trustworthy pre-call briefs for sales teams</div>
+        <h3>Sales Call Research Agent</h3>
+
+        <p>
+          Translated client requirements into an automated research workflow
+          and implemented source-reliability tiers plus a review gate across
+          six repository files.
+        </p>
+
+        <div class="project-outcome">
+          Working prototype with source-verification checks
+        </div>
       </article>
+
       <article class="project-card">
         <div class="project-number">03</div>
-        <h3>Connect 4 Learning Project</h3>
-        <p>Guided 20 high school students through object-oriented Java development as they built a feature-complete Connect 4 game with persistent game history.</p>
-        <div class="project-outcome">Outcome: foundational concepts turned into working software</div>
+        <h3>Java Programming Instruction</h3>
+
+        <p>
+          Guided 20 high school students through object-oriented Java
+          development as they built a feature-complete Connect 4 game
+          with persistent game history.
+        </p>
+
+        <div class="project-outcome">
+          Co-taught 20 high school students
+        </div>
       </article>
     </div>
   </section>
 
+  <!-- EDIT EXPERIENCE HERE -->
   <section id="experience">
-    <div class="section-label">Experience</div>
-    <div class="divider"></div>
-    <h2>Where I've worked.</h2>
+    <div class="section-label">Background</div>
+    <h2>Professional experience</h2>
+
     <div class="experience-list">
       <article class="exp-item">
         <div class="exp-meta">
-          <div class="exp-company">MyDD.ai</div>
+          <div class="exp-company">
+            <a
+              href="https://joinraile.ai/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >RAILE</a> (formerly MyDD.ai)
+          </div>
           <div class="exp-date">May 2026 — Aug 2026</div>
         </div>
+
         <div>
-          <h3 class="exp-role">AI Research & Product Analyst</h3>
-          <p class="exp-summary">Analyzed product safety and behavior for a children's AI chatbot with parent visibility.</p>
+          <h3 class="exp-role">AI Research &amp; Product Analyst</h3>
+          <p class="exp-summary">
+            Analyzed product safety and behavior for a children's AI
+            chatbot with parent visibility.
+          </p>
+
           <ul class="exp-points">
-            <li>Ran the KORA child-safety benchmark across 781 scenarios, earning a 91.7% exemplary score and the #1 conversation-safety ranking on the public leaderboard.</li>
-            <li>Built a product analytics dashboard for historical runs, category-level risk scores, and head-to-head model comparisons.</li>
-            <li>Diagnosed five crisis-handling failure patterns and shipped production prompt fixes across six age-band configurations through GitHub pull requests.</li>
-            <li>Identified a pre-launch parasocial-attachment risk, prompting product design changes before release.</li>
+            <li>
+              Ran the KORA child-safety benchmark across 781 scenarios,
+              earning a 91.7% exemplary score and the #1 conversation-safety
+              ranking on the public leaderboard.
+            </li>
+            <li>
+              Built a product analytics dashboard for historical runs,
+              category-level risk scores, and head-to-head model comparisons.
+            </li>
+            <li>
+              Diagnosed five crisis-handling failure patterns and shipped
+              production prompt fixes across six age-band configurations
+              through GitHub pull requests.
+            </li>
+            <li>
+              Identified a pre-launch parasocial-attachment risk, prompting
+              product design changes before release.
+            </li>
           </ul>
+
           <div class="exp-tags">
-            <span class="tag">Product Analytics</span><span class="tag">AI Safety</span><span class="tag">Benchmarking</span><span class="tag">Data Visualization</span><span class="tag">Prompt Engineering</span>
+            <span class="tag">Product Analytics</span>
+            <span class="tag">AI Safety</span>
+            <span class="tag">Benchmarking</span>
+            <span class="tag">Data Visualization</span>
+            <span class="tag">Prompt Engineering</span>
           </div>
         </div>
       </article>
@@ -391,17 +904,39 @@
           <div class="exp-company">Guidewise</div>
           <div class="exp-date">May 2026 — Sep 2026</div>
         </div>
+
         <div>
           <h3 class="exp-role">Founding Claude Consulting Team Member</h3>
-          <p class="exp-summary">Built and evaluated AI-agent workflows for enterprise consulting engagements.</p>
+          <p class="exp-summary">
+            Built and evaluated AI-agent workflows for enterprise
+            consulting engagements.
+          </p>
+
           <ul class="exp-points">
-            <li>Selected as a founding member of Guidewise's Claude consulting team within Anthropic's Claude Partner Network.</li>
-            <li>Built a Discovery Call Prep Agent from specification to working prototype, automating research and pre-call brief generation.</li>
-            <li>Implemented source-reliability tiers and review-gate checks across six repository files to prevent unsupported claims.</li>
-            <li>Earned Anthropic Academy and IBM watsonx certifications supporting enterprise AI-agent work.</li>
+            <li>
+              Selected as a founding member of Guidewise's Claude consulting
+              team within Anthropic's Claude Partner Network.
+            </li>
+            <li>
+              Built a Discovery Call Prep Agent from specification to working
+              prototype, automating research and pre-call brief generation.
+            </li>
+            <li>
+              Implemented source-reliability tiers and review-gate checks
+              across six repository files to prevent unsupported claims.
+            </li>
+            <li>
+              Earned Anthropic Academy and IBM watsonx certifications
+              supporting enterprise AI-agent work.
+            </li>
           </ul>
+
           <div class="exp-tags">
-            <span class="tag">Claude AI</span><span class="tag">AI Agents</span><span class="tag">MCP</span><span class="tag">IBM watsonx</span><span class="tag">Enterprise Consulting</span>
+            <span class="tag">Claude AI</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">MCP</span>
+            <span class="tag">IBM watsonx</span>
+            <span class="tag">Enterprise Consulting</span>
           </div>
         </div>
       </article>
@@ -411,16 +946,36 @@
           <div class="exp-company">Accenture / DuPont</div>
           <div class="exp-date">Jun 2025 — Aug 2025</div>
         </div>
+
         <div>
           <h3 class="exp-role">Summer Business Analyst</h3>
-          <p class="exp-summary">Supported an Azure-hosted SAP migration during a major corporate divestment.</p>
+          <p class="exp-summary">
+            Supported an Azure-hosted SAP migration during a major
+            corporate divestment.
+          </p>
+
           <ul class="exp-points">
-            <li>Analyzed thousands of SAP records in Microsoft Azure and translated findings into executive-ready visuals.</li>
-            <li>Presented analysis during weekly reviews with a 30-person global team.</li>
-            <li>Tracked 3–30 defect tickets daily using macro-enabled Excel tools, maintaining migration visibility for U.S. and international stakeholders.</li>
+            <li>
+              Analyzed thousands of SAP records in Microsoft Azure and
+              translated findings into executive-ready visuals.
+            </li>
+            <li>
+              Presented analysis during weekly reviews with a 30-person
+              global team.
+            </li>
+            <li>
+              Tracked 3–30 defect tickets daily using macro-enabled Excel
+              tools, maintaining migration visibility for U.S. and
+              international stakeholders.
+            </li>
           </ul>
+
           <div class="exp-tags">
-            <span class="tag">SAP</span><span class="tag">Microsoft Azure</span><span class="tag">Excel Macros</span><span class="tag">Consulting</span><span class="tag">Data Analysis</span>
+            <span class="tag">SAP</span>
+            <span class="tag">Microsoft Azure</span>
+            <span class="tag">Excel Macros</span>
+            <span class="tag">Consulting</span>
+            <span class="tag">Data Analysis</span>
           </div>
         </div>
       </article>
@@ -430,68 +985,260 @@
           <div class="exp-company">UPenn / Heights Philadelphia</div>
           <div class="exp-date">Jun 2024 — Aug 2024</div>
         </div>
+
         <div>
           <h3 class="exp-role">BLI Computer Science Instructor</h3>
-          <p class="exp-summary">Co-taught intermediate Java programming to 20 high school students.</p>
+          <p class="exp-summary">
+            Co-taught intermediate Java programming to 20 high school students.
+          </p>
+
           <ul class="exp-points">
-            <li>Taught object-oriented concepts including classes, inheritance, loops, and debugging.</li>
-            <li>Guided students through building a feature-complete Connect 4 game with persistent game history in IntelliJ IDEA.</li>
+            <li>
+              Taught object-oriented concepts including classes, inheritance,
+              loops, and debugging.
+            </li>
+            <li>
+              Guided students through building a feature-complete Connect 4
+              game with persistent game history in IntelliJ IDEA.
+            </li>
           </ul>
+
           <div class="exp-tags">
-            <span class="tag">Java</span><span class="tag">OOP</span><span class="tag">IntelliJ IDEA</span><span class="tag">Education</span><span class="tag">Debugging</span>
+            <span class="tag">Java</span>
+            <span class="tag">OOP</span>
+            <span class="tag">IntelliJ IDEA</span>
+            <span class="tag">Education</span>
+            <span class="tag">Debugging</span>
           </div>
         </div>
       </article>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="section-label">Skills & Certifications</div>
-    <div class="divider"></div>
-    <h2>What I work with.</h2>
-    <div class="skills-grid" style="margin-bottom: 3rem;">
-      <div class="skill-group"><div class="skill-group-title">Product & Analytics</div><div class="skill-items"><span class="skill-item">Product Analytics</span><span class="skill-item">Quantitative Benchmarking</span><span class="skill-item">Data Analysis</span><span class="skill-item">Data Storytelling</span><span class="skill-item">Dashboard Design</span><span class="skill-item">Stakeholder Communication</span></div></div>
-      <div class="skill-group"><div class="skill-group-title">AI & Emerging Tech</div><div class="skill-items"><span class="skill-item">Claude AI</span><span class="skill-item">Claude Code</span><span class="skill-item">Prompt Engineering</span><span class="skill-item">AI Agent Development</span><span class="skill-item">Model Context Protocol</span><span class="skill-item">LLM Evaluation</span></div></div>
-      <div class="skill-group"><div class="skill-group-title">Enterprise & Development</div><div class="skill-items"><span class="skill-item">SAP</span><span class="skill-item">Microsoft Azure</span><span class="skill-item">SQL</span><span class="skill-item">Python</span><span class="skill-item">Java</span><span class="skill-item">Node.js</span><span class="skill-item">Git/GitHub</span></div></div>
-      <div class="skill-group"><div class="skill-group-title">Tools & Platforms</div><div class="skill-items"><span class="skill-item">Excel Macros</span><span class="skill-item">Microsoft Office</span><span class="skill-item">Google Workspace</span><span class="skill-item">IBM watsonx</span><span class="skill-item">IntelliJ IDEA</span><span class="skill-item">OBS Studio</span></div></div>
-    </div>
+  <!-- EDIT ABOUT SECTION HERE -->
+  <section id="about">
+    <div class="section-label">Introduction</div>
+    <h2>About me</h2>
 
-    <div class="section-label" style="margin-bottom: 1rem;">Certifications</div>
-    <div class="certs-grid">
-      <div class="cert-card"><div class="cert-issuer">Anthropic Academy</div><div class="cert-name">Introduction to Agent Skills</div><div class="cert-date">June 2026</div></div>
-      <div class="cert-card"><div class="cert-issuer">Anthropic Academy</div><div class="cert-name">Building with the Claude API</div><div class="cert-date">June 2026</div></div>
-      <div class="cert-card"><div class="cert-issuer">Anthropic Academy</div><div class="cert-name">Introduction to Model Context Protocol</div><div class="cert-date">June 2026</div></div>
-      <div class="cert-card"><div class="cert-issuer">Anthropic Academy</div><div class="cert-name">Claude Code in Action</div><div class="cert-date">June 2026</div></div>
-      <div class="cert-card"><div class="cert-issuer">IBM</div><div class="cert-name">watsonx AI Agents (Level 1)</div><div class="cert-date">July 2026</div></div>
-      <div class="cert-card"><div class="cert-issuer">IBM</div><div class="cert-name">watsonx Data Platform (Level 1)</div><div class="cert-date">July 2026</div></div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a senior at Penn State studying Enterprise Technology
+          Integration, graduating in May 2027. I'm also pursuing a Business
+          Fundamentals Certificate from the Smeal College of Business.
+        </p>
+
+        <p>
+          In 2026, I worked across two AI organizations. At RAILE, I ran a
+          large-scale child-safety benchmark, translated the findings into a
+          product analytics dashboard, and shipped safety improvements to
+          production. At Guidewise, I was a founding member of a Claude
+          consulting team within Anthropic's Claude Partner Network,
+          contributing to AI-agent workflows for enterprise clients.
+        </p>
+
+        <p>
+          Previously, I supported a major corporate divestment as an
+          Accenture business analyst and taught Java programming to high
+          school students at the University of Pennsylvania. I'm seeking
+          full-time opportunities in data analytics, product analytics, AI,
+          and technology consulting beginning May 2027.
+        </p>
+      </div>
+
+      <aside class="about-facts" aria-label="Quick facts">
+        <div class="fact">
+          <strong>May 2027</strong>
+          <span>Penn State graduation</span>
+        </div>
+        <div class="fact">
+          <strong>Data analytics</strong>
+          <span>Career interest</span>
+        </div>
+        <div class="fact">
+          <strong>First-generation</strong>
+          <span>College student from Philadelphia</span>
+        </div>
+      </aside>
     </div>
   </section>
 
+  <!-- EDIT SKILLS AND CERTIFICATIONS HERE -->
+  <section id="skills">
+    <div class="section-label">Technical background</div>
+    <h2>Skills &amp; certifications</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-group-title">Data &amp; Product Analysis</div>
+        <div class="skill-items">
+          <span class="skill-item">Product Analytics</span>
+          <span class="skill-item">Quantitative Benchmarking</span>
+          <span class="skill-item">Data Analysis</span>
+          <span class="skill-item">Data Storytelling</span>
+          <span class="skill-item">Dashboard Design</span>
+          <span class="skill-item">Stakeholder Communication</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">AI Tools &amp; Development</div>
+        <div class="skill-items">
+          <span class="skill-item">Claude AI</span>
+          <span class="skill-item">Claude Code</span>
+          <span class="skill-item">Prompt Engineering</span>
+          <span class="skill-item">AI Agent Development</span>
+          <span class="skill-item">Model Context Protocol</span>
+          <span class="skill-item">LLM Evaluation</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Programming &amp; Enterprise Systems</div>
+        <div class="skill-items">
+          <span class="skill-item">SAP</span>
+          <span class="skill-item">Microsoft Azure</span>
+          <span class="skill-item">SQL</span>
+          <span class="skill-item">Python</span>
+          <span class="skill-item">Java</span>
+          <span class="skill-item">Node.js</span>
+          <span class="skill-item">Git/GitHub</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Tools &amp; Platforms</div>
+        <div class="skill-items">
+          <span class="skill-item">Excel Macros</span>
+          <span class="skill-item">Microsoft Office</span>
+          <span class="skill-item">Google Workspace</span>
+          <span class="skill-item">IBM watsonx</span>
+          <span class="skill-item">IntelliJ IDEA</span>
+          <span class="skill-item">OBS Studio</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label" style="margin-bottom: 1rem;">
+      Certifications
+    </div>
+
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-issuer">Anthropic Academy</div>
+        <div class="cert-name">Introduction to Agent Skills</div>
+        <div class="cert-date">June 2026</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-issuer">Anthropic Academy</div>
+        <div class="cert-name">Building with the Claude API</div>
+        <div class="cert-date">June 2026</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-issuer">Anthropic Academy</div>
+        <div class="cert-name">Introduction to Model Context Protocol</div>
+        <div class="cert-date">June 2026</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-issuer">Anthropic Academy</div>
+        <div class="cert-name">Claude Code in Action</div>
+        <div class="cert-date">June 2026</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-issuer">IBM</div>
+        <div class="cert-name">watsonx AI Agents (Level 1)</div>
+        <div class="cert-date">July 2026</div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-issuer">IBM</div>
+        <div class="cert-name">watsonx Data Platform (Level 1)</div>
+        <div class="cert-date">July 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT SCHOLARSHIPS HERE -->
   <section id="honors">
-    <div class="section-label">Honors</div>
-    <div class="divider"></div>
-    <h2>Scholarships & Recognition.</h2>
+    <div class="section-label">Education &amp; community</div>
+    <h2>Scholarships</h2>
+
     <div class="honors-list">
-      <div class="honor-item"><div><div class="honor-name">Heights Scholar</div><div class="honor-org">Heights Scholarship Program · Philadelphia, PA</div></div><div class="honor-year">2019–</div></div>
-      <div class="honor-item"><div><div class="honor-name">Lenfest Scholar</div><div class="honor-org">Brook J. Lenfest Foundation</div></div><div class="honor-year">2023</div></div>
-      <div class="honor-item"><div><div class="honor-name">HIFF Scholar</div><div class="honor-org">Herb it Forward Foundation</div></div><div class="honor-year">2023</div></div>
-      <div class="honor-item"><div><div class="honor-name">SMASH Wharton Scholar</div><div class="honor-org">Summer Math and Sciences Honors · University of Pennsylvania</div></div><div class="honor-year">2019</div></div>
+      <div class="honor-item">
+        <div>
+          <div class="honor-name">Heights Scholar</div>
+          <div class="honor-org">
+            Heights Scholarship Program · Philadelphia, PA
+          </div>
+        </div>
+        <div class="honor-year">2019–</div>
+      </div>
+
+      <div class="honor-item">
+        <div>
+          <div class="honor-name">Lenfest Scholar</div>
+          <div class="honor-org">Brook J. Lenfest Foundation</div>
+        </div>
+        <div class="honor-year">2023</div>
+      </div>
+
+      <div class="honor-item">
+        <div>
+          <div class="honor-name">HIFF Scholar</div>
+          <div class="honor-org">Herb it Forward Foundation</div>
+        </div>
+        <div class="honor-year">2023</div>
+      </div>
+
+      <div class="honor-item">
+        <div>
+          <div class="honor-name">SMASH Wharton Scholar</div>
+          <div class="honor-org">
+            Summer Math and Sciences Honors · University of Pennsylvania
+          </div>
+        </div>
+        <div class="honor-year">2019</div>
+      </div>
     </div>
   </section>
 </main>
 
+<!-- EDIT CONTACT DETAILS HERE -->
 <div class="contact-section" id="contact">
-  <div class="section-label" style="text-align:center; margin-bottom: 1rem;">Contact</div>
-  <h2>Let's build something useful.</h2>
-  <p>I'm open to full-time product analytics, AI, and technology consulting opportunities beginning May 2027.</p>
+  <div class="section-label">Contact</div>
+  <h2>Get in touch</h2>
+
+  <p>
+    I'm graduating in May 2027 and seeking full-time opportunities in
+    data analytics, product analytics, AI, and technology consulting.
+  </p>
+
   <div class="contact-links">
-    <a href="mailto:jackluong7@gmail.com" class="btn btn-primary">Email Jack</a>
-    <a href="https://linkedin.com/in/jackluong7" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
-    <a href="https://github.com/jackluong7" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+    <a href="mailto:jackluong7@gmail.com" class="btn btn-primary">
+      Email Jack
+    </a>
+
+    <a
+      href="https://linkedin.com/in/jackluong7"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-outline"
+    >LinkedIn</a>
+
+    <a
+      href="https://github.com/jackluong7"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-outline"
+    >GitHub</a>
   </div>
 </div>
 
-<footer>© 2026 Jack Luong · Philadelphia, PA · Designed and built by Jack Luong</footer>
+<footer>© 2026 Jack Luong · Philadelphia, PA</footer>
 
 <script>
   const toggle = document.querySelector('.nav-toggle');
@@ -499,6 +1246,7 @@
 
   toggle.addEventListener('click', () => {
     const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+
     toggle.setAttribute('aria-expanded', String(!isOpen));
     navLinks.classList.toggle('open', !isOpen);
     toggle.textContent = isOpen ? 'Menu' : 'Close';
