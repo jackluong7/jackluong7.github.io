@@ -204,42 +204,51 @@ h1 em {
 
 .btn-outline:hover { background: var(--wash); }
 
-.hero-aside {
-  padding: 32px;
-  background: var(--wash);
-  border: 1px solid var(--line);
-  position: relative;
-}
-
-.hero-aside::before {
-  content: 'JL';
-  font-family: var(--serif);
-  font-size: 100px;
-  line-height: 1;
-  color: #b9c6b1;
-  display: block;
-  margin-bottom: 40px;
-  letter-spacing: -10px;
-}
-
-.hero-aside h2 {
-  font-size: 30px;
-  margin: 12px 0 18px;
-}
-
-.hero-aside p {
-  font-size: 13px;
-  color: var(--muted);
+.hero-portrait {
   margin: 0;
+  width: min(100%, 400px);
+  justify-self: end;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 14px 14px 0 var(--wash);
 }
 
-.aside-bottom {
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.portrait-caption {
   display: flex;
   justify-content: space-between;
-  margin-top: 30px;
-  padding-top: 15px;
-  border-top: 1px solid #bec9b5;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 20px 8px 7px;
+  border-top: 1px solid var(--line);
+}
+
+.portrait-caption .eyebrow {
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.portrait-caption strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.portrait-location {
+  padding-bottom: 3px;
+  color: var(--muted);
   font-size: 10px;
+  white-space: nowrap;
 }
 
 .intro-strip {
@@ -589,7 +598,7 @@ footer {
   }
 
   h1 { letter-spacing: -2px; }
-  .hero-aside { padding: 24px; }
+  .hero-portrait { width: min(100%, 360px); }
   .projects-grid { grid-template-columns: 1fr; }
 
   .project-card {
@@ -638,21 +647,14 @@ footer {
   h1 { font-size: 57px; }
   .hero-sub { font-size: 15px; }
 
-  .hero-aside {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 0 20px;
+  .hero-portrait {
+    width: min(100%, 320px);
+    justify-self: center;
+    box-shadow: 8px 8px 0 var(--wash);
   }
 
-  .hero-aside::before {
-    grid-row: 1 / 5;
-    font-size: 70px;
-    align-self: center;
-    margin: 0;
-  }
-
-  .hero-aside h2 { font-size: 24px; }
-  .aside-bottom { margin-top: 16px; }
+  .portrait-caption { padding: 16px 5px 5px; }
+  .portrait-caption strong { font-size: 16px; }
 
   .intro-strip {
     display: grid;
@@ -766,20 +768,22 @@ footer {
       </div>
     </div>
 
-    <aside class="hero-aside" aria-label="Introduction">
-      <div class="eyebrow">Career interests</div>
-      <h2>Data analytics &amp;<br>technology consulting</h2>
-
-      <p>
-        Seeking full-time roles beginning May 2027, with interests in
-        business intelligence, product analytics, and AI.
-      </p>
-
-      <div class="aside-bottom">
-        <span>Graduating May 2027</span>
-        <span>Philadelphia, PA</span>
-      </div>
-    </aside>
+    <figure class="hero-portrait">
+      <img
+        src="linkedin-headshot.png"
+        alt="Jack Luong smiling in a tan blazer"
+        width="1243"
+        height="1243"
+        fetchpriority="high"
+      >
+      <figcaption class="portrait-caption">
+        <div>
+          <div class="eyebrow">Career interests</div>
+          <strong>Data analytics &amp; technology consulting</strong>
+        </div>
+        <span class="portrait-location">Philadelphia, PA</span>
+      </figcaption>
+    </figure>
   </header>
 
   <div class="intro-strip" aria-label="Experience across organizations">
