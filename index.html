@@ -124,7 +124,7 @@ main {
   display: grid;
   grid-template-columns: 1.3fr .7fr;
   gap: 7%;
-  align-items: start;
+  align-items: center;
 }
 
 .hero-tag,
@@ -166,6 +166,29 @@ h1 em {
   color: var(--green);
 }
 
+.hero-name-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 36px);
+  margin-bottom: 26px;
+}
+
+.hero-name-row h1 {
+  margin: 0;
+}
+
+.hero-name-portrait {
+  display: block;
+  width: clamp(128px, 13vw, 168px);
+  aspect-ratio: 1;
+  flex: none;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 4px solid var(--paper);
+  box-shadow: 0 0 0 1px var(--line), 8px 8px 0 var(--wash);
+}
+
 .hero-sub {
   max-width: 490px;
   font-size: 16px;
@@ -204,51 +227,42 @@ h1 em {
 
 .btn-outline:hover { background: var(--wash); }
 
-.hero-portrait {
-  margin: 0;
-  width: min(100%, 300px);
-  justify-self: end;
-  padding: 12px;
-  background: #fff;
+.hero-aside {
+  padding: 32px;
+  background: var(--wash);
   border: 1px solid var(--line);
-  box-shadow: 14px 14px 0 var(--wash);
+  position: relative;
 }
 
-.hero-portrait img {
+.hero-aside::before {
+  content: 'JL';
+  font-family: var(--serif);
+  font-size: 100px;
+  line-height: 1;
+  color: #b9c6b1;
   display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center;
+  margin-bottom: 40px;
+  letter-spacing: -10px;
 }
 
-.portrait-caption {
+.hero-aside h2 {
+  font-size: 30px;
+  margin: 12px 0 18px;
+}
+
+.hero-aside p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.aside-bottom {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
-  gap: 16px;
-  padding: 20px 8px 7px;
-  border-top: 1px solid var(--line);
-}
-
-.portrait-caption .eyebrow {
-  color: var(--green);
-  margin-bottom: 8px;
-}
-
-.portrait-caption strong {
-  display: block;
-  font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.25;
-  font-weight: 400;
-}
-
-.portrait-location {
-  padding-bottom: 3px;
-  color: var(--muted);
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #bec9b5;
   font-size: 10px;
-  white-space: nowrap;
 }
 
 .intro-strip {
@@ -598,7 +612,7 @@ footer {
   }
 
   h1 { letter-spacing: -2px; }
-  .hero-portrait { width: min(100%, 360px); }
+
   .projects-grid { grid-template-columns: 1fr; }
 
   .project-card {
@@ -644,17 +658,10 @@ footer {
     gap: 32px;
   }
 
-  h1 { font-size: 57px; }
+  h1 { font-size: clamp(44px, 14vw, 57px); }
+  .hero-name-row { gap: 12px; }
+  .hero-name-portrait { width: clamp(84px, 27vw, 112px); }
   .hero-sub { font-size: 15px; }
-
-  .hero-portrait {
-    width: min(100%, 250px);
-    justify-self: center;
-    box-shadow: 8px 8px 0 var(--wash);
-  }
-
-  .portrait-caption { padding: 16px 5px 5px; }
-  .portrait-caption strong { font-size: 16px; }
 
   .intro-strip {
     display: grid;
@@ -750,7 +757,16 @@ footer {
   <header class="hero">
     <div class="hero-main">
       <div class="hero-tag">Philadelphia, PA · Penn State</div>
-      <h1>Jack<br><em>Luong.</em></h1>
+      <div class="hero-name-row">
+        <h1>Jack<br><em>Luong.</em></h1>
+        <img
+          class="hero-name-portrait"
+          src="linkedin-headshot.png"
+          alt="Jack Luong smiling in a tan blazer"
+          width="1243"
+          height="1243"
+        >
+      </div>
 
       <p class="hero-sub">
         I'm a senior studying Enterprise Technology Integration at Penn State.
@@ -768,22 +784,20 @@ footer {
       </div>
     </div>
 
-    <figure class="hero-portrait">
-      <img
-        src="linkedin-headshot.png"
-        alt="Jack Luong smiling in a tan blazer"
-        width="1243"
-        height="1243"
-        fetchpriority="high"
-      >
-      <figcaption class="portrait-caption">
-        <div>
-          <div class="eyebrow">Career interests</div>
-          <strong>Data analytics &amp; technology consulting</strong>
-        </div>
-        <span class="portrait-location">Philadelphia, PA</span>
-      </figcaption>
-    </figure>
+    <aside class="hero-aside" aria-label="Introduction">
+      <div class="eyebrow">Career interests</div>
+      <h2>Data analytics &amp;<br>technology consulting</h2>
+
+      <p>
+        Seeking full-time roles beginning May 2027, with interests in
+        business intelligence, product analytics, and AI.
+      </p>
+
+      <div class="aside-bottom">
+        <span>Graduating May 2027</span>
+        <span>Philadelphia, PA</span>
+      </div>
+    </aside>
   </header>
 
   <div class="intro-strip" aria-label="Experience across organizations">
